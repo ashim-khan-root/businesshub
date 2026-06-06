@@ -1,0 +1,4 @@
+/* SPA routing — serve index.html for all non-file routes */
+/*  https://developers.cloudflare.com/pages/platform/redirects/ */
+#/   /  301
+/*  /index.html  200
